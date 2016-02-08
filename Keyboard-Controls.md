@@ -1,5 +1,7 @@
 Keyboard controls for manipulating the camera inside Tubeworld.
 
+---
+
 **Linear Motion**
 * Up Arrow             move forward
 * Down Arrow           move backward
@@ -9,5 +11,7 @@ Keyboard controls for manipulating the camera inside Tubeworld.
 * Shift + Right Arrow  pan down 
 * e                    decrease linear motion speed
 * r                    increase linear motion speed
-
+---
+**Rotational Motion**
+* a
   
