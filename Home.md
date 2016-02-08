@@ -1,4 +1,4 @@
-[[Tubeworld/master/images/testing.png]]
+![text](images/testing.png)
 Welcome to the Tubeworld wiki!
 
 
