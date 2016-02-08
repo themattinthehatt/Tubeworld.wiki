@@ -1,3 +1,3 @@
 Welcome to the Tubeworld wiki!
 
-[[Tubeworld/images/testing.png]]
+[[themattinthehatt/Tubeworld/images/testing.png]]
