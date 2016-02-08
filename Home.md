@@ -1,5 +1,6 @@
 Welcome to the Tubeworld wiki!
-![alt text](wiki/images/testing.png "Kapow!")
+<img src="https://github.com/themattinthehatt/Tubeworld/wiki/images/testing.png" width="48">
+
 
 
 
