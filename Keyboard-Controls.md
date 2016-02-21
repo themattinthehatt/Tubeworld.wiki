@@ -33,8 +33,12 @@ Many of the sites in Tubeworld have predefined camera routines that can be initi
 * 2 - camera preset 1
 * 3 - camera preset 2, not yet defined for any of the sites
 
+* Shift + 0 - returns camera to site 0 (the center of Tubeworld)
+* Shift + (1-9) - returns camera to site (1-9)
+
 ---
 
 **Other**
 * Space bar - pauses dynamics of sites
 * Backspace - resets dynamics of all sites
+* Shift + Tab - cycles through background options
