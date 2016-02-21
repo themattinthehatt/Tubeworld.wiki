@@ -29,7 +29,7 @@ Keyboard controls for manipulating the camera inside Tubeworld.
 Many of the sites in Tubeworld have predefined camera routines that can be initiated through key commands.
 
 * 0 - resets camera to center of closest site
-* 1 - returns camera to free viewing mode (as does most any other key)
+* 1 - returns camera to free viewing mode
 * 2 - camera preset 1
 * 3 - camera preset 2, not yet defined for any of the sites
 * Shift + 0 - returns camera to site 0 (the center of Tubeworld)
